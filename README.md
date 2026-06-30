@@ -11,7 +11,7 @@ This project was created as a portfolio project to practice React, TypeScript, r
 
 ## Live Demo
 
-Coming soon
+https://balina83.github.io/sportfit/
 
 ## Features
 
